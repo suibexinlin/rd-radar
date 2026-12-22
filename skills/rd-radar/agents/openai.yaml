@@ -1,0 +1,4 @@
+interface:
+  display_name: "研投有数"
+  short_description: "从年报中筛选投后回访与续投对象，复查减员企业并追踪研发项目"
+  default_prompt: "请用 $rd-radar 分析已投企业的年报，列出风险排查、续投考察和落选复查名单，说明先联系谁、核实什么。"
