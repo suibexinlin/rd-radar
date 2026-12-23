@@ -1,0 +1,31 @@
+name: 研投有数试用反馈
+description: 回访顺序、风险提示、续投考察或安装使用方面的意见
+title: "[试用反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: 反馈公开可见。请使用虚拟示例或概括描述，不要提交姓名、联系方式、机构名称、持仓、客户资料或内部文件。
+  - type: dropdown
+    id: task
+    attributes:
+      label: 您关注的是哪一项工作？
+      options:
+        - 风险排查
+        - 续投考察
+        - 落选复查
+        - 安排回访与跟踪项目
+        - 次年复盘
+        - 下载、安装或数据导入
+        - 其他
+  - type: textarea
+    id: observation
+    attributes:
+      label: 哪一点最有用，或最需要改进？
+      placeholder: 例如，虚拟组合中的第 15 家企业虽然落选，但我希望提前了解……
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 您还会核实哪些信息？这些信息会怎样影响您的决定？
+      description: 选填。用一两句话说明即可。

@@ -1,14 +1,22 @@
 # 研投有数 · R&D Radar
 
+[![最新版本](https://img.shields.io/github/v/release/suibexinlin/rd-radar?style=flat&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=3a5375)](https://github.com/suibexinlin/rd-radar/releases/latest)
+[![收藏](https://img.shields.io/github/stars/suibexinlin/rd-radar?style=flat&label=%E6%94%B6%E8%97%8F&color=3a5375)](https://github.com/suibexinlin/rd-radar/stargazers)
+[![Skill 下载](https://img.shields.io/github/downloads/suibexinlin/rd-radar/rd-radar-skill.zip?style=flat&label=Skill%20%E4%B8%8B%E8%BD%BD&color=227465&displayAssetName=false)](https://github.com/suibexinlin/rd-radar/releases)
+[![完整项目下载](https://img.shields.io/github/downloads/suibexinlin/rd-radar/rd-radar-project.zip?style=flat&label=%E5%AE%8C%E6%95%B4%E9%A1%B9%E7%9B%AE%E4%B8%8B%E8%BD%BD&color=227465&displayAssetName=false)](https://github.com/suibexinlin/rd-radar/releases)
+[![Excel 示例下载](https://img.shields.io/github/downloads/suibexinlin/rd-radar/rd-radar-example.xlsx?style=flat&label=Excel%20%E7%A4%BA%E4%BE%8B%E4%B8%8B%E8%BD%BD&color=227465&displayAssetName=false)](https://github.com/suibexinlin/rd-radar/releases)
+
 **年报披露后，先回访哪几家企业？哪些企业虽然落选，还值得继续跟踪？**
 
 研投有数是一款面向科技投资机构的投后管理 Skill。给它一组已投企业的年报数据和回访名额，就能得到一份 Excel 工作簿，列明先联系谁、为什么、回访时问什么，以及何时重新考察落选项目。
 
 适用范围为已有连续两年可比年报的中国非金融 A 股上市公司。可在 Codex 中使用，也可以独立运行本地程序。
 
-[下载独立 Skill 安装包](https://github.com/suibexinlin/rd-radar/raw/refs/heads/main/releases/rd-radar-v1.0.0-Skill.zip) · [下载完整项目](https://github.com/suibexinlin/rd-radar/archive/refs/heads/main.zip)
+[先看 Excel 复盘示例](https://github.com/suibexinlin/rd-radar/releases/latest/download/rd-radar-example.xlsx) · [下载完整项目](https://github.com/suibexinlin/rd-radar/releases/latest/download/rd-radar-project.zip) · [下载独立 Skill 安装包](https://github.com/suibexinlin/rd-radar/releases/latest/download/rd-radar-skill.zip)
 
-[查看虚拟组合复盘](examples/研投有数_虚拟组合复盘.xlsx) · [下载年报模板](skills/rd-radar/assets/年报数据模板.xlsx) · [项目跟踪模板](skills/rd-radar/assets/项目跟踪模板.csv) · [九种策略](skills/rd-radar/references/method.md)
+[年报数据模板](skills/rd-radar/assets/年报数据模板.xlsx) · [项目跟踪模板](skills/rd-radar/assets/项目跟踪模板.csv) · [九种策略](skills/rd-radar/references/method.md) · [反馈使用体验](https://github.com/suibexinlin/rd-radar/issues/new?template=feedback.yml)
+
+下载次数按 GitHub 正式发布的三个附件分别累计。重复下载会重复计数，旧链接和 GitHub 自动生成的源码压缩包不在统计范围内。
 
 ## 一家经营排名第一的企业，为什么落选了？
 
@@ -73,3 +81,7 @@ python skills/rd-radar/scripts/screen.py --input "../年报数据.xlsx" --year 2
 本工具依据机构投资者投后决策的历史年报模拟研究设计。九种单项策略与36种两两组合比较的是相同名额下能找到多少家符合次年经营和研发条件的企业。预约顺序和项目登记是实务安排。相对名次不能解释为单家公司的投资收益或违约概率。续投评估还需要核实项目、资金安排与估值。
 
 计算脚本在本地读写，不联网，不需要金融数据库密钥。使用大模型时，文件处理范围取决于所选服务与机构设置。请把真实持仓、访谈资料及输出保存在仓库之外。示例全部虚构，原始研究数据和商业资料未随附。
+
+## 试用反馈
+
+如果这份名单交给您，您会先联系哪家企业？哪一条核查建议会改变您的判断？欢迎[以虚拟示例为例提出建议](https://github.com/suibexinlin/rd-radar/issues/new?template=feedback.yml)。留言公开可见，请勿上传真实持仓、客户资料或内部文件。
